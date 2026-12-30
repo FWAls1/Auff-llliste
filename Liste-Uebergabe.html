@@ -23,6 +23,7 @@ h1 { margin: 4px 0 2px; font-size: 24px; line-height: 1.2; }
 .balken i { display: block; height: 100%; width: 0; background: #3fbf7f; transition: width 0.25s; }
 h3 { margin: 18px 0 7px; font-size: 14px; color: var(--accent); }
 h3.ueber { color: #d97706; }
+.stand { margin: 24px 0 0; text-align: center; color: var(--muted); font-size: 12px; }
 label { display: flex; align-items: center; gap: 12px; min-height: 52px; margin: 0 0 8px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 13px; background: var(--surface); }
 input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: #23945a; }
 input:checked + span { text-decoration: line-through; color: var(--muted); }
@@ -33,6 +34,7 @@ input:checked + span { text-decoration: line-through; color: var(--muted); }
 <p id="info"></p>
 <div id="kopf" hidden><span id="stat" role="status"></span><div class="balken"><i id="prog"></i></div></div>
 <main id="liste"></main>
+<p class="stand">Übergabe-Seite, Version 2</p>
 <script>
 (() => {
   'use strict';
