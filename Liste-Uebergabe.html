@@ -65,6 +65,12 @@ input:checked + span { text-decoration: line-through; color: var(--muted); }
     try {
       data = await decode(code);
       if (!Array.isArray(data.g)) throw new Error();
+      // „Überladen“ kommt als Gruppe mit, wird aber gesondert gezeigt.
+      const surplus = data.g.find((g) => g[0] === 'Überladen');
+      if (surplus) {
+        data.u = surplus[1];
+        data.g = data.g.filter((g) => g !== surplus);
+      }
     } catch (e) {
       $('info').textContent = 'Die Liste konnte nicht gelesen werden. Bitte den QR-Code noch einmal scannen und den Browser aktuell halten.';
       return;
